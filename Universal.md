@@ -11,6 +11,10 @@ Incorporating Sybil rank & other approaches to prevent fake accounts from collec
 * Organizations tackling these issues
   * [BrightID](https://www.brightid.org/)
 
+### Developing fiat on/off ramps
+  * [Binance](https://www.binance.com/en)
+  * [MakerDAO}(https://makerdao.com/)
+
 ### Providing global internet access
 
 * Organizations tackling these issues
@@ -31,3 +35,4 @@ Incorporating Sybil rank & other approaches to prevent fake accounts from collec
 Providing UBI isn't helpful if people don't have the information they need to use their money wisely. This means promoting access to resources for financial literacy and facilitated disclosure of profits in order to minimize informational asymmetry.
 
 * Organizations tackling these issues
+  * [Yave](https://www.yave.io/)
