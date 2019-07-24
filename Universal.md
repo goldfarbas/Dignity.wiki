@@ -13,7 +13,7 @@ Incorporating Sybil rank & other approaches to prevent fake accounts from collec
 
 ### Developing fiat on/off ramps
   * [Binance](https://www.binance.com/en)
-  * [MakerDAO}(https://makerdao.com/)
+  * [MakerDAO](https://makerdao.com/)
 
 ### Providing global internet access
 
