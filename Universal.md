@@ -26,7 +26,7 @@ Incorporating Sybil rank & other approaches to prevent fake accounts from collec
 ### Providing digital identity to the world's population
 
 * Organizations tackling these issues
-  *[U.N. Sustainable Development Goal 16.9](https://sustainabledevelopment.un.org/sdg16) - "By 2030, provide legal identity for all, including birth registration"
+  * [U.N. Sustainable Development Goal 16.9](https://sustainabledevelopment.un.org/sdg16) - "By 2030, provide legal identity for all, including birth registration"
 
 ## Economic issues
 
