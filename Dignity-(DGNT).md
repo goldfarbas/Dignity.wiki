@@ -1,0 +1,1 @@
+The purpose of the Dignity (DGNT) token is to demonstrate how to fund a Universal Basic Income (UBI) using [monetary](https://github.com/goldfarbas/Dignity/wiki/Monetary-Policy) rather than [fiscal](https://github.com/goldfarbas/Dignity/wiki/Fiscal-Policy) policy.
