@@ -14,6 +14,10 @@ A UBI distributed using cryptocurrency and [monetary policy](https://github.com/
   * Dates: 2018 to present
   * Details: GoodDollar is a smart contract that has a built-in social interest rate specific to each person based on their personal data.
 
+* [Kuwa](https://www.kuwa.org/)
+  * Dates: 
+  * Details: An effort to implement a "Kuwa-driven Basic Income Faucet."
+
 * [Mannabase](https://www.mannabase.com/)
   * Dates: 2015 to present
   * Details: Mannabase allows users to sign up to receive free tokens.
