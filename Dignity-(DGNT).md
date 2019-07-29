@@ -2,7 +2,7 @@ The Dignity (DGNT) token is a proof-of-concept for how to fund a Universal Basic
 
 There are still a number of [obstacles to UBI](https://github.com/goldfarbas/Dignity/wiki#obstacles-to-ubi) that need to be addressed before we have a system that's both [universal](https://github.com/goldfarbas/Dignity/wiki/Universal) and [sustainable](https://github.com/goldfarbas/Dignity/wiki/Sustainable).
 
-#Design Choices
+# Design Choices
 This section explains how DGNT demonstrates a [universal](https://github.com/goldfarbas/Dignity/wiki/Universal) and [sustainable](https://github.com/goldfarbas/Dignity/wiki/Sustainable) way to develop a UBI.
 
 ## Initial Supply
