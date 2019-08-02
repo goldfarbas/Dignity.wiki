@@ -6,7 +6,7 @@ Dignity is developing a proof-of-concept called the [Dignity (DGNT)](https://git
 
 # Contents
 
-1. [Roadmap to UBI]()
+1. [Roadmap to UBI](https://github.com/goldfarbas/Dignity/wiki/Roadmap-to-UBI)
    * How to make it [universal](https://github.com/goldfarbas/Dignity/wiki/Universal)?
 
    * How to fund it in a [sustainable](https://github.com/goldfarbas/Dignity/wiki/Sustainable) manner?
