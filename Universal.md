@@ -2,19 +2,13 @@ A "universal" income needs universal distribution, which means global access to 
 
 Creating universal access to UBI has both [technical](https://github.com/goldfarbas/Dignity/wiki/Universal/_edit#technical-issues) and [economic](https://github.com/goldfarbas/Dignity/wiki/Universal#economic-issues) components.
 
-# Contents
-
- * [Technical Problems](https://github.com/goldfarbas/Dignity/wiki/Universal/_edit#technical-issues)
-     * [Solving the "double-claim" problem](https://github.com/goldfarbas/Dignity/wiki/Universal#solving-the-double-claim-problem)
-     * [Developing fiat on/off ramps](https://github.com/goldfarbas/Dignity/wiki/Universal#developing-fiat-onoff-ramps)
-     * [Providing global internet access](https://github.com/goldfarbas/Dignity/wiki/Universal#providing-global-internet-access)
-     * [Equipping the global population with smart devices](https://github.com/goldfarbas/Dignity/wiki/Universal#equipping-the-global-population-with-smart-devices)
-     * [Providing digital identity to the world's population](https://github.com/goldfarbas/Dignity/wiki/Universal#providing-digital-identity-to-the-worlds-population)
-
-  * [Economic Problems](https://github.com/goldfarbas/Dignity/wiki/Universal#economic-issues)
-    * [Informational vs Representational Value](https://github.com/goldfarbas/Dignity/wiki/Universal#informational-vs-representational-value)
-
 # Technical problems
+
+* [Solving the "double-claim" problem](https://github.com/goldfarbas/Dignity/wiki/Universal#solving-the-double-claim-problem)
+* [Developing fiat on/off ramps](https://github.com/goldfarbas/Dignity/wiki/Universal#developing-fiat-onoff-ramps)
+* [Providing global internet access](https://github.com/goldfarbas/Dignity/wiki/Universal#providing-global-internet-access)
+* [Equipping the global population with smart devices](https://github.com/goldfarbas/Dignity/wiki/Universal#equipping-the-global-population-with-smart-devices)
+* [Providing digital identity to the world's population](https://github.com/goldfarbas/Dignity/wiki/Universal#providing-digital-identity-to-the-worlds-population)
 
 ## Solving the "double-claim" problem
 
@@ -41,6 +35,8 @@ Incorporating Sybil rank & other approaches to prevent fake accounts from collec
   * [U.N. Sustainable Development Goal 16.9](https://sustainabledevelopment.un.org/sdg16) - "By 2030, provide legal identity for all, including birth registration"
 
 # Economic problems
+
+* [Informational vs Representational Value](https://github.com/goldfarbas/Dignity/wiki/Universal#informational-vs-representational-value)
 
 ## Informational vs Representational Value
 
