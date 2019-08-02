@@ -13,7 +13,7 @@ Dignity is developing a proof-of-concept called the [Dignity (DGNT)](https://git
 
    * How to maximize the [security](https://github.com/goldfarbas/Dignity/wiki/Security) of participants?
 
-   * What constitutes ["basic"]() income?
+   * What constitutes ["basic"](https://github.com/goldfarbas/Dignity/wiki/Basic) income?
 
 2. [UBI Pilots by Approach](https://github.com/goldfarbas/Dignity/wiki/Approaches-to-UBI)
    * [Crypto UBI using Fiscal Policy](https://github.com/goldfarbas/Dignity/wiki/Crypto-UBI-using-Fiscal-Policy)
