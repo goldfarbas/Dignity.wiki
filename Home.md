@@ -8,16 +8,12 @@ Dignity is developing a proof-of-concept called the [Dignity (DGNT)](https://git
 
 1. [Roadmap to UBI]()
    * How to make it [universal](https://github.com/goldfarbas/Dignity/wiki/Universal)?
-     * [Technical Problems](https://github.com/goldfarbas/Dignity/wiki/Universal#technical-problems)
-     * [Economic Problems]()
 
    * How to fund it in a [sustainable](https://github.com/goldfarbas/Dignity/wiki/Sustainable) manner?
-     * [Fiscal Policy](https://github.com/goldfarbas/Dignity/wiki/Fiscal-Policy)
-     * [Monetary Policy](https://github.com/goldfarbas/Dignity/wiki/Monetary-Policy)
 
-   * How to maximize the [security](https://github.com/goldfarbas/Dignity/wiki/Security) of participants
-     * [Procedural](https://github.com/goldfarbas/Dignity/wiki/Security/_edit#procedural)
-     * [Technical](https://github.com/goldfarbas/Dignity/wiki/Security/_edit#technical)
+   * How to maximize the [security](https://github.com/goldfarbas/Dignity/wiki/Security) of participants?
+
+   * What constitutes ["basic"]() income?
 
 2. [UBI Pilots by Approach](https://github.com/goldfarbas/Dignity/wiki/Approaches-to-UBI)
    * [Crypto UBI using Fiscal Policy](https://github.com/goldfarbas/Dignity/wiki/Crypto-UBI-using-Fiscal-Policy)
